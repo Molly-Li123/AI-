@@ -1,0 +1,10 @@
+export const ITEM_TYPES = ['上衣', '外套', '裤子', '裙子', '鞋子', '包袋'] as const;
+export const STYLES = ['极简通勤', '复古学院', '街头休闲', '法式松弛', '韩系干净', '机能运动', '温柔约会', '轻户外'] as const;
+export const SCENES = ['上班', '约会', '周末出游', '聚会', '通勤上学', '旅行', '面试'] as const;
+export const SEASONS = ['春夏', '秋冬', '春秋'] as const;
+export type ItemType = typeof ITEM_TYPES[number];
+export type Style = typeof STYLES[number];
+export type Scene = typeof SCENES[number];
+export type Season = typeof SEASONS[number];
+export const MAX_IMAGE_BYTES = 10 * 1024 * 1024;
+export const ACCEPTED_IMAGE_TYPES = ['image/jpeg', 'image/png', 'image/webp'];

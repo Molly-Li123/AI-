@@ -1,0 +1,2 @@
+export const VARIANTS_PER_STYLE = 3;
+export const DEFAULT_IMAGE_CONCURRENCY = 4;
